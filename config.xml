@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<loadbalancing>
+  <strategyname>LCF</strategyname>
+  <slave>
+    <url>http://localhost:9000</url>
+  </slave>
+  <slave>
+    <url>http://localhost:9001</url>
+  </slave>
+</loadbalancing>

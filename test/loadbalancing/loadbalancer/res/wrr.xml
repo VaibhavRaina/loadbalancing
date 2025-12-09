@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<loadbalancing>
+    <strategyname>WRR</strategyname>
+    <slave>
+        <url>http://localhost:8080</url>
+        <weight>30</weight>
+    </slave>
+    <slave>
+        <url>http://localhost:8081</url>
+        <weight>58</weight>
+    </slave>
+</loadbalancing>
